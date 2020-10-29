@@ -1,1 +1,0 @@
-![](https://www.ikea.com/ru/ru/images/products/dekad-budilnik-chernyy__0637379_PE698263_S5.JPG)
